@@ -1,0 +1,8 @@
+{
+  "name": "qaoo-business-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure Dify API bridge for QAOO Business",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
