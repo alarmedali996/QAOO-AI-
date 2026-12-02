@@ -27,6 +27,11 @@
       <section class="content">
         <div class="hero-row"><div><div class="eyebrow">YOUR BUSINESS, IN ONE WORKSPACE</div><h1 id="welcome">Good work starts with a clear plan.</h1><p class="lead">Practical tools to shape your marketing, product messaging, and next business move.</p></div><div class="hero-mark"><img src="./logo.svg" alt="QAOO mark"></div></div>
         <div class="notice"><span>ⓘ</span><div><b>Honest preview</b><p>This is a free product preview. Generative AI, accounts, cloud saving, and payments are not connected yet. The builders below create local draft templates only.</p></div></div>
+        <section class="ai-panel panel" id="aiAssistant">
+          <div class="panel-head"><div><div class="eyebrow">DIFY-POWERED AI</div><h2>QAOO AI Assistant</h2><p>Ask for help with a business task, marketing idea, or product message.</p></div><span class="ai-pulse">AI</span></div>
+          <form id="aiForm" class="ai-form"><label class="sr-only" for="aiPrompt">Your question</label><textarea id="aiPrompt" rows="3" maxlength="4000" required placeholder="Describe what you need help with..."></textarea><div class="ai-form-foot"><span id="aiStatus">AI connection needs setup.</span><button class="primary" type="submit" id="aiSend">Ask QAOO AI →</button></div></form>
+          <div class="ai-answer" id="aiAnswer" hidden aria-live="polite"></div>
+        </section>
         <div class="section-head"><div><div class="eyebrow">YOUR TOOLKIT</div><h2>Move from idea to action</h2></div><span class="tiny-label">5 WORKSPACES</span></div>
         <div class="tool-grid">
           <button class="tool-card" data-view="marketing"><span class="tool-icon mint">✳</span><span class="card-arrow">↗</span><b>Marketing Studio</b><small>Shape a campaign brief and clear value proposition.</small><em>Open studio</em></button>
