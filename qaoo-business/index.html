@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b4a3a">
+  <meta name="description" content="QAOO Business — practical AI tools for growing businesses.">
+  <title>QAOO Business — Work smarter. Grow further.</title>
+  <link rel="icon" href="./logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="QAOO Business home"><img src="./logo.svg" alt=""><span>QAOO <b>BUSINESS</b></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav">
+        <button class="nav-link active" data-view="overview"><span>▦</span> Overview</button>
+        <button class="nav-link" data-view="marketing"><span>✳</span> Marketing Studio</button>
+        <button class="nav-link" data-view="social"><span>◉</span> Social Content</button>
+        <button class="nav-link" data-view="product"><span>◇</span> Product Copy</button>
+        <button class="nav-link" data-view="strategy"><span>⌁</span> Business Planner</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="plan-card"><span class="plan-dot"></span><div><b>Free workspace</b><small>Prototype mode</small></div></div><small class="muted">QAOO Business · Preview</small></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button><div class="crumb">Workspace <span>/</span> <b id="crumbName">Overview</b></div><div class="top-actions"><span class="status"><i></i> Demo mode</span><select id="language" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option><option value="am">አማርኛ</option></select><div class="avatar">Q</div></div></header>
+      <section class="content">
+        <div class="hero-row"><div><div class="eyebrow">YOUR BUSINESS, IN ONE WORKSPACE</div><h1 id="welcome">Good work starts with a clear plan.</h1><p class="lead">Practical tools to shape your marketing, product messaging, and next business move.</p></div><div class="hero-mark"><img src="./logo.svg" alt="QAOO mark"></div></div>
+        <div class="notice"><span>ⓘ</span><div><b>Honest preview</b><p>This is a free product preview. Generative AI, accounts, cloud saving, and payments are not connected yet. The builders below create local draft templates only.</p></div></div>
+        <div class="section-head"><div><div class="eyebrow">YOUR TOOLKIT</div><h2>Move from idea to action</h2></div><span class="tiny-label">5 WORKSPACES</span></div>
+        <div class="tool-grid">
+          <button class="tool-card" data-view="marketing"><span class="tool-icon mint">✳</span><span class="card-arrow">↗</span><b>Marketing Studio</b><small>Shape a campaign brief and clear value proposition.</small><em>Open studio</em></button>
+          <button class="tool-card" data-view="social"><span class="tool-icon lilac">◉</span><span class="card-arrow">↗</span><b>Social Content</b><small>Draft a social post structure for your audience.</small><em>Open studio</em></button>
+          <button class="tool-card" data-view="product"><span class="tool-icon peach">◇</span><span class="card-arrow">↗</span><b>Product Copy</b><small>Organize product benefits into a useful description.</small><em>Open studio</em></button>
+          <button class="tool-card" data-view="strategy"><span class="tool-icon blue">⌁</span><span class="card-arrow">↗</span><b>Business Planner</b><small>Turn a goal into practical next steps and measures.</small><em>Open planner</em></button>
+        </div>
+        <div class="bottom-grid"><div class="panel"><div class="panel-head"><div><div class="eyebrow">GET STARTED</div><h3>Build a stronger business brief</h3></div><span class="round-icon">↗</span></div><p>Start with the customer you serve, the problem you solve, and the outcome you promise.</p><button class="primary" data-view="strategy">Create a business plan <span>→</span></button></div><div class="panel quiet-panel"><div class="eyebrow">PRODUCT PRINCIPLE</div><h3>Useful first. Intelligent next.</h3><p>QAOO is being built around clear workflows, trustworthy outputs, and tools that save small businesses time.</p><div class="mini-tags"><span>Simple</span><span>Practical</span><span>Global</span></div></div></div>
+        <section class="builder panel" id="builder" hidden><div class="panel-head"><div><div class="eyebrow">QAOO WORKSPACE</div><h2 id="builderTitle">Marketing Studio</h2><p id="builderDesc">Create a structured starting point for your next campaign.</p></div><button class="close-btn" id="closeBuilder" aria-label="Close">×</button></div><form id="draftForm"><div class="form-grid"><label>Business or product<input id="business" required maxlength="100" placeholder="e.g. handmade skincare shop"></label><label>Target customer<input id="audience" required maxlength="120" placeholder="e.g. busy professionals"></label><label class="wide">Goal or key details<textarea id="details" rows="3" maxlength="500" placeholder="What do you offer, and what should the customer do next?"></textarea></label></div><button class="primary" type="submit">Create local draft <span>→</span></button><p class="form-note">This uses an on-device template, not an AI model or external service.</p></form><div class="output" id="output" hidden><div class="output-head"><b>Your working draft</b><button class="copy-btn" id="copyBtn">Copy draft</button></div><pre id="draftText"></pre></div></section>
+        <footer>© 2026 QAOO Business <span>Built for businesses everywhere.</span></footer>
+      </section>
+    </main>
+  </div>
+  <script src="./app.js"></script>
+</body></html>
