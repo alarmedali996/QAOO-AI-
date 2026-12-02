@@ -1,16 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="QAOO Business">
-  <defs>
-    <linearGradient id="bg" x1="55" y1="35" x2="455" y2="480" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0B6B50"/><stop offset="1" stop-color="#063D31"/>
-    </linearGradient>
-    <linearGradient id="ring" x1="110" y1="95" x2="385" y2="400" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#D8FFE8"/><stop offset="1" stop-color="#65D99E"/>
-    </linearGradient>
-  </defs>
-  <rect x="16" y="16" width="480" height="480" rx="128" fill="url(#bg)"/>
-  <circle cx="236" cy="232" r="137" fill="none" stroke="url(#ring)" stroke-width="38"/>
-  <path d="m309 334 99 99" fill="none" stroke="#8AF0B8" stroke-width="43" stroke-linecap="round"/>
-  <path d="M154 283v-54h38v54M213 283V177h38v106M272 283V139h38v144" fill="none" stroke="#E7FFF0" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m151 190 71-47 52 15 66-67" fill="none" stroke="#79F0AD" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m311 91 29-3-3 29" fill="none" stroke="#79F0AD" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<defs><linearGradient id="bg" x1="60" y1="30" x2="450" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#9AF32F"/><stop offset=".4" stop-color="#00B95D"/><stop offset="1" stop-color="#003F35"/></linearGradient><linearGradient id="orb" x1="90" y1="100" x2="420" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#DFFF73"/><stop offset="1" stop-color="#00B95D"/></linearGradient></defs>
+<rect x="12" y="12" width="488" height="488" rx="124" fill="#fff"/>
+<circle cx="240" cy="228" r="150" fill="none" stroke="url(#bg)" stroke-width="56"/>
+<path d="m342 332 98 98" fill="none" stroke="#006B4C" stroke-width="62" stroke-linecap="round"/>
+<path d="M145 285v-62h43v62M213 285V165h44v120M281 285V115h44v170" fill="url(#bg)"/>
+<path d="M65 310c100-45 230-145 335-250" fill="none" stroke="url(#orb)" stroke-width="24" stroke-linecap="round"/>
 </svg>
