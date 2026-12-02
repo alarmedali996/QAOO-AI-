@@ -1,30 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" role="img" aria-labelledby="title desc">
-  <title id="title">QAOO Business</title>
-  <desc id="desc">QAOO Business — work smarter, grow faster. Emerald Q symbol with an upward business-growth motif.</desc>
-  <defs>
-    <linearGradient id="tile" x1="22" y1="18" x2="210" y2="218" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0B6B50"/><stop offset="1" stop-color="#063D31"/>
-    </linearGradient>
-    <linearGradient id="mint" x1="56" y1="52" x2="184" y2="190" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#C9F8DF"/><stop offset="1" stop-color="#61D69C"/>
-    </linearGradient>
-    <linearGradient id="word" x1="260" y1="55" x2="710" y2="168" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#123D31"/><stop offset="1" stop-color="#087B59"/>
-    </linearGradient>
-    <filter id="shadow" x="0" y="0" width="250" height="250" color-interpolation-filters="sRGB">
-      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#064E3B" flood-opacity=".14"/>
-    </filter>
-  </defs>
-  <g filter="url(#shadow)">
-    <rect x="14" y="14" width="212" height="212" rx="54" fill="url(#tile)"/>
-    <circle cx="118" cy="116" r="66" fill="none" stroke="url(#mint)" stroke-width="19"/>
-    <path d="M151 164 190 203" fill="none" stroke="#8AF0B8" stroke-width="20" stroke-linecap="round"/>
-    <path d="M78 143v-23h19v23M108 143V99h19v44M138 143V79h19v64" fill="none" stroke="#D8FFE8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="m76 106 35-23 26 7 34-34" fill="none" stroke="#79F0AD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="m157 56 14-2-2 14" fill="none" stroke="#79F0AD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <text x="264" y="111" fill="url(#word)" font-family="Inter,Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="-5">QAOO</text>
-  <text x="270" y="157" fill="#0A7655" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="750" letter-spacing="7">BUSINESS</text>
-  <path d="M270 181h390" stroke="#CBEBDD" stroke-width="2"/>
-  <text x="270" y="211" fill="#55766A" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="550" letter-spacing="1.5">WORK SMARTER. GROW FASTER.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="title desc">
+<title id="title">QAOO Business — Work Smarter, Grow Faster</title>
+<desc id="desc">Emerald and lime QAOO Business logo with a circular Q, upward bars, orbiting swoosh, AI badge, and business tagline on a white background.</desc>
+<defs>
+ <linearGradient id="qring" x1="140" y1="175" x2="620" y2="670" gradientUnits="userSpaceOnUse"><stop stop-color="#8FF52D"/><stop offset=".42" stop-color="#00B95D"/><stop offset="1" stop-color="#003F35"/></linearGradient>
+ <linearGradient id="letters" x1="620" y1="280" x2="1410" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#07563F"/><stop offset="1" stop-color="#002F2B"/></linearGradient>
+ <linearGradient id="swoosh" x1="100" y1="470" x2="900" y2="250" gradientUnits="userSpaceOnUse"><stop stop-color="#B8F52B"/><stop offset=".48" stop-color="#00C96B"/><stop offset="1" stop-color="#007C52"/></linearGradient>
+ <linearGradient id="badge" x1="1230" y1="120" x2="1460" y2="270" gradientUnits="userSpaceOnUse"><stop stop-color="#28D83B"/><stop offset="1" stop-color="#005C50"/></linearGradient>
+ <filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1536" height="1024" fill="#fff"/>
+<ellipse cx="370" cy="690" rx="320" ry="22" fill="#0B5B43" opacity=".10" filter="url(#soft)"/>
+<!-- Q emblem -->
+<circle cx="355" cy="410" r="220" fill="none" stroke="url(#qring)" stroke-width="82"/>
+<path d="M500 555 625 680" fill="none" stroke="#006B4C" stroke-width="92" stroke-linecap="round"/>
+<!-- rising bars -->
+<path d="M260 505V430h48v75M340 505V365h49v140M420 505V300h50v205" fill="url(#qring)"/>
+<!-- orbital swoosh -->
+<path d="M65 565C190 520 430 375 615 220C670 174 625 160 565 190C690 138 710 205 640 275C480 430 240 600 105 625C40 638 35 600 65 565Z" fill="url(#swoosh)"/>
+<path d="M65 565C190 520 430 375 615 220" fill="none" stroke="#D7FF6B" stroke-width="8" opacity=".9"/>
+<!-- QAOO wordmark -->
+<text x="625" y="500" font-family="Inter,Arial,sans-serif" font-size="300" font-weight="850" letter-spacing="-20" fill="url(#letters)">QAOO</text>
+<path d="M635 500C720 430 790 405 905 410" fill="none" stroke="url(#swoosh)" stroke-width="14" stroke-linecap="round"/>
+<!-- AI badge and sparkles -->
+<rect x="1230" y="112" width="205" height="116" rx="58" fill="url(#badge)"/>
+<text x="1332" y="194" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="76" font-weight="850" font-style="italic" fill="#fff">AI</text>
+<path d="M1450 98 1464 138 1504 152 1464 166 1450 206 1436 166 1396 152 1436 138Z" fill="#10B947"/>
+<path d="M1490 190 1498 213 1521 221 1498 229 1490 252 1482 229 1459 221 1482 213Z" fill="#18C94B"/>
+<!-- Business wordmark -->
+<text x="645" y="675" font-family="Inter,Arial,sans-serif" font-size="176" font-weight="800" letter-spacing="-7" fill="#002F2B">Business</text>
+<text x="485" y="790" font-family="Inter,Arial,sans-serif" font-size="60" font-style="italic" font-weight="450" fill="#123D35">Work Smarter</text>
+<circle cx="970" cy="770" r="10" fill="#19BD4A"/>
+<text x="1020" y="790" font-family="Inter,Arial,sans-serif" font-size="60" font-style="italic" font-weight="450" fill="#123D35">Grow Faster</text>
+<path d="M300 860C600 760 1030 910 1450 760C1260 890 650 930 300 860Z" fill="url(#swoosh)"/>
 </svg>
