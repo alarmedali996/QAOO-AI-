@@ -3,12 +3,12 @@
     <img src="client/public/assets/logo.svg" height="256">
   </a>
   <h1 align="center">
-    <a href="https://github.com/alarmedali996/QAOO-AI-">QAOO AI</a>
+    <a href="https://github.com/alarmedali996/QAOO-AI-">QAOO Business</a>
   </h1>
 </p>
 
 <p align="center">
-  <strong>QAOO AI — an AI assistant platform built on the open-source LibreChat project</strong> ·
+  <strong>QAOO Business — an AI workspace for marketing, e-commerce, customer support, and business productivity, built on the open-source LibreChat foundation.</strong> ·
   <a href="README.zh.md">中文</a>
 </p>
 
