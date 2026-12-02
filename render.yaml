@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: qaoo-business
+    runtime: static
+    plan: free
+    buildCommand: ""
+    staticPublishPath: ./qaoo-business
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
