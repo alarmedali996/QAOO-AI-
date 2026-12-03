@@ -48,8 +48,15 @@ const server=http.createServer(async(req,res)=>{
       upstream=await fetch(DIFY_BASE_URL+"/chat-messages",{method:"POST",headers:{"Authorization":"Bearer "+DIFY_API_KEY,"Content-Type":"application/json"},body:JSON.stringify({inputs:{},query,response_mode:"blocking",conversation_id:"",user}),signal:controller.signal});
     } finally {clearTimeout(timeout);}
     const data=await upstream.json().catch(()=>({}));
-    if(!upstream.ok) return send(res,502,{error:"The AI provider could not complete this request. Check the Dify app, model provider, and quota."},origin);
-    return send(res,200,{answer:typeof data.answer==="string"?data.answer:"",conversation_id:data.conversation_id||null},origin);
+    if(!upstream.ok) {
+      const providerCode=typeof data.code==="string"?data.code:"upstream_error";
+      const providerMessage=typeof data.message==="string"?data.message.slice(0,500):"Dify returned an unsuccessful response.";
+      console.error("Dify request failed",JSON.stringify({status:upstream.status,code:providerCode,message:providerMessage}));
+      return send(res,502,{error:"Dify could not generate a response.",provider_status:upstream.status,provider_code:providerCode,provider_message:providerMessage},origin);
+    }
+    const answer=typeof data.answer==="string"?data.answer:"";
+    if(!answer.trim()) return send(res,502,{error:"Dify returned an empty answer. Check the app's published workflow and answer output.",provider_code:"empty_answer"},origin);
+    return send(res,200,{answer,conversation_id:data.conversation_id||null},origin);
   }catch(err){
     const message=err.name==="AbortError"?"The AI request timed out. Please try again.":"The AI service is temporarily unavailable.";
     return send(res,500,{error:message},origin);
