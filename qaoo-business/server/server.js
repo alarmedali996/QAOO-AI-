@@ -45,7 +45,7 @@ const server=http.createServer(async(req,res)=>{
     const controller=new AbortController(); const timeout=setTimeout(()=>controller.abort(),90000);
     let upstream;
     try{
-      upstream=await fetch(DIFY_BASE_URL+"/chat-messages",{method:"POST",headers:{"Authorization":"Bearer "+DIFY_API_KEY,"Content-Type":"application/json"},body:JSON.stringify({inputs:{},query,response_mode:"blocking",conversation_id:"",user}),signal:controller.signal});
+      upstream=await fetch(DIFY_BASE_URL+"/chat-messages",{method:"POST",headers:{"Authorization":"Bearer "+DIFY_API_KEY,"Content-Type":"application/json"},body:JSON.stringify({inputs:{},query,response_mode:"blocking",conversation_id:typeof body.conversation_id==="string"?body.conversation_id:"",user}),signal:controller.signal});
     } finally {clearTimeout(timeout);}
     const data=await upstream.json().catch(()=>({}));
     if(!upstream.ok) {
