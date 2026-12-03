@@ -1,34 +1,69 @@
-const labels={en:{overview:"Overview",marketing:"Marketing Studio",social:"Social Content",product:"Product Copy",strategy:"Business Planner",welcome:"Good work starts with a clear plan.",create:"Create local draft",copied:"Copied",copy:"Copy draft"},ar:{overview:"نظرة عامة",marketing:"استوديو التسويق",social:"محتوى التواصل",product:"وصف المنتج",strategy:"مخطط الأعمال",welcome:"العمل الجيد يبدأ بخطة واضحة.",create:"إنشاء مسودة محلية",copied:"تم النسخ",copy:"نسخ المسودة"},am:{overview:"አጠቃላይ እይታ",marketing:"የግብይት ስቱዲዮ",social:"የማህበራዊ ይዘት",product:"የምርት ጽሑፍ",strategy:"የንግድ እቅድ",welcome:"ጥሩ ሥራ በግልጽ እቅድ ይጀምራል።",create:"አካባቢያዊ ረቂቅ ፍጠር",copied:"ተቀድቷል",copy:"ረቂቅ ቅዳ"}};
-const descriptions={marketing:"Create a structured starting point for your next campaign.",social:"Plan a useful social post around one customer need.",product:"Turn product facts into a clear, benefit-led description.",strategy:"Break a business goal into practical next steps."};
+const labels={
+ en:{overview:"Overview",marketing:"Marketing Studio",social:"Social Content",product:"Product Copy",strategy:"Business Planner",welcome:"Good work starts with a clear plan.",create:"Generate with QAOO AI",thinking:"Thinking…",copy:"Copy result",copied:"Copied",ready:"Ready to help with your business.",connecting:"Connecting securely to QAOO AI…",error:"AI service unavailable. Please try again.",empty:"Please enter your business details."},
+ ar:{overview:"نظرة عامة",marketing:"استوديو التسويق",social:"محتوى التواصل",product:"وصف المنتج",strategy:"مخطط الأعمال",welcome:"العمل الجيد يبدأ بخطة واضحة.",create:"أنشئ باستخدام QAOO AI",thinking:"جارٍ التفكير…",copy:"نسخ النتيجة",copied:"تم النسخ",ready:"مستعد لمساعدتك في عملك.",connecting:"جارٍ الاتصال الآمن بـ QAOO AI…",error:"خدمة الذكاء الاصطناعي غير متاحة. حاول مجددًا.",empty:"أدخل تفاصيل نشاطك التجاري."},
+ am:{overview:"አጠቃላይ እይታ",marketing:"የግብይት ስቱዲዮ",social:"የማህበራዊ ይዘት",product:"የምርት ጽሑፍ",strategy:"የንግድ እቅድ",welcome:"ጥሩ ሥራ በግልጽ እቅድ ይጀምራል።",create:"በQAOO AI አመንጭ",thinking:"በማሰብ ላይ…",copy:"ውጤቱን ቅዳ",copied:"ተቀድቷል",ready:"ለንግድዎ ለመርዳት ዝግጁ ነኝ።",connecting:"ከQAOO AI ጋር በደህና በመገናኘት ላይ…",error:"የAI አገልግሎቱ አልተገኘም። እንደገና ይሞክሩ።",empty:"እባክዎ የንግድዎን ዝርዝር ያስገቡ።"}
+};
+const descriptions={marketing:"Create a tailored campaign, offer, and value proposition.",social:"Create platform-ready social content for your audience.",product:"Write a clear, benefit-led product description.",strategy:"Turn your business goal into a practical action plan."};
 const titleByView={marketing:"Marketing Studio",social:"Social Content",product:"Product Copy",strategy:"Business Planner"};
 let currentView="overview";
-const builder=document.getElementById("builder"), output=document.getElementById("output");
-function openView(view){if(view==="overview"){builder.hidden=true;document.getElementById("crumbName").textContent="Overview";currentView=view;return;}currentView=view;document.getElementById("crumbName").textContent=titleByView[view];document.getElementById("builderTitle").textContent=titleByView[view];document.getElementById("builderDesc").textContent=descriptions[view];builder.hidden=false;output.hidden=true;document.querySelectorAll(".nav-link").forEach(x=>x.classList.toggle("active",x.dataset.view===view));builder.scrollIntoView({behavior:"smooth",block:"start"});document.getElementById("sidebar").classList.remove("open")}
-document.querySelectorAll("[data-view]").forEach(el=>el.addEventListener("click",()=>openView(el.dataset.view)));
-document.getElementById("closeBuilder").addEventListener("click",()=>{builder.hidden=true;currentView="overview";document.getElementById("crumbName").textContent="Overview"});
-document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("sidebar").classList.toggle("open"));
-document.getElementById("draftForm").addEventListener("submit",e=>{e.preventDefault();const business=document.getElementById("business").value.trim(),audience=document.getElementById("audience").value.trim(),details=document.getElementById("details").value.trim();let draft="";
-if(currentView==="marketing")draft="CAMPAIGN BRIEF\n\nBusiness: "+business+"\nTarget customer: "+audience+"\nOffer / context: "+(details||"Add your offer and customer problem.")+"\n\nVALUE PROPOSITION\nWe help "+audience+" with "+business+" by focusing on a clear customer need and a specific outcome.\n\nNEXT STEPS\n1. Confirm the customer problem.\n2. Choose one measurable campaign goal.\n3. Prepare one clear offer and call to action.\n4. Test the message with a small audience.\n5. Review results and improve.";
-else if(currentView==="social")draft="SOCIAL POST OUTLINE\n\nOpening: Are you looking for a better way to solve a problem that matters to you?\n\nContext: "+business+" is designed for "+audience+".\n\nKey message: "+(details||"Explain one specific benefit in simple language.")+"\n\nCall to action: Learn more or contact us to find out whether this is right for you.\n\nBefore publishing: verify every claim, add a real image, and include your preferred contact method.";
-else if(currentView==="product")draft="PRODUCT DESCRIPTION WORKSHEET\n\nProduct: "+business+"\nIdeal customer: "+audience+"\n\nOverview: "+business+" is intended for "+audience+". "+(details||"Add the product's verified features and intended use.")+"\n\nCUSTOMER BENEFITS\n• Describe the main problem it addresses.\n• Explain the most useful verified feature.\n• Add dimensions, materials, compatibility, or terms where relevant.\n\nCTA: Contact us for details or availability.";
-else draft="BUSINESS ACTION PLAN\n\nBusiness: "+business+"\nPrimary customer: "+audience+"\nGoal / context: "+(details||"Define one measurable 30-day goal.")+"\n\nFIRST 5 ACTIONS\n1. Interview 5 potential customers about their needs.\n2. Write one clear offer and price hypothesis.\n3. Create a simple landing page explaining the value.\n4. Reach out to 20 relevant prospects personally.\n5. Track conversations, conversions, and feedback.\n\nWEEKLY METRICS\n• Qualified enquiries\n• Sales / conversions\n• Customer feedback\n• Cost and time per acquired customer\n\nReview results weekly and adjust based on evidence.";
-document.getElementById("draftText").textContent=draft;output.hidden=false;});
-document.getElementById("copyBtn").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(document.getElementById("draftText").textContent);document.getElementById("copyBtn").textContent=labels[document.getElementById("language").value].copied;setTimeout(()=>document.getElementById("copyBtn").textContent=labels[document.getElementById("language").value].copy,1400)}catch{document.getElementById("copyBtn").textContent="Select and copy"}});
-document.getElementById("language").addEventListener("change",e=>{const lang=e.target.value;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.getElementById("welcome").textContent=labels[lang].welcome;document.querySelectorAll(".nav-link").forEach(x=>{const key=x.dataset.view;x.lastChild.textContent=" "+labels[lang][key]});document.getElementById("copyBtn").textContent=labels[lang].copy;});
-
+const builder=document.getElementById("builder"),output=document.getElementById("output");
 const aiForm=document.getElementById("aiForm");
-if(aiForm){
- const aiPrompt=document.getElementById("aiPrompt"), aiStatus=document.getElementById("aiStatus"), aiAnswer=document.getElementById("aiAnswer"), aiSend=document.getElementById("aiSend");
- const aiUser="qaoo-web-"+(sessionStorage.getItem("qaoo_ai_user")||(()=>{const id=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2));sessionStorage.setItem("qaoo_ai_user",id);return id})());
- aiForm.addEventListener("submit",async e=>{
-  e.preventDefault(); const query=aiPrompt.value.trim(); if(!query)return;
-  aiSend.disabled=true; aiSend.textContent="Thinking…"; aiStatus.textContent="Connecting securely to QAOO AI…"; aiAnswer.hidden=false; aiAnswer.textContent="Generating your response…";
-  try{
-   const response=await fetch("https://qaoo-business-ai.onrender.com/api/ai/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query,user:aiUser})});
-   const data=await response.json().catch(()=>({}));
-   if(!response.ok)throw new Error(data.error||"AI service is not configured yet.");
-   aiAnswer.textContent=data.answer||"The AI returned an empty response."; aiStatus.textContent="Response generated by Dify.";
-  }catch(err){aiAnswer.textContent=err.message==="Failed to fetch"?"The AI backend is waking up or not reachable yet. Please try again shortly.":err.message;aiStatus.textContent="AI setup required or service unavailable."}
-  finally{aiSend.disabled=false;aiSend.textContent="Ask QAOO AI →"}
- });
+const aiPrompt=document.getElementById("aiPrompt"),aiStatus=document.getElementById("aiStatus"),aiAnswer=document.getElementById("aiAnswer"),aiSend=document.getElementById("aiSend");
+const language=document.getElementById("language");
+const aiUser="qaoo-web-"+(sessionStorage.getItem("qaoo_ai_user")||(()=>{const id=crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2);sessionStorage.setItem("qaoo_ai_user",id);return id})());
+let conversationId=sessionStorage.getItem("qaoo_ai_conversation")||"";
+function currentLabels(){return labels[language.value]||labels.en}
+function openView(view){
+ if(view==="overview"){builder.hidden=true;document.getElementById("crumbName").textContent=currentLabels().overview;currentView=view;return;}
+ if(!titleByView[view])return;
+ currentView=view;document.getElementById("crumbName").textContent=titleByView[view];document.getElementById("builderTitle").textContent=titleByView[view];document.getElementById("builderDesc").textContent=descriptions[view];builder.hidden=false;output.hidden=true;
+ document.querySelectorAll(".nav-link").forEach(x=>x.classList.toggle("active",x.dataset.view===view));
+ builder.scrollIntoView({behavior:"smooth",block:"start"});document.getElementById("sidebar").classList.remove("open");
 }
+document.querySelectorAll("[data-view]").forEach(el=>el.addEventListener("click",()=>openView(el.dataset.view)));
+document.getElementById("closeBuilder").addEventListener("click",()=>{builder.hidden=true;currentView="overview";document.getElementById("crumbName").textContent=currentLabels().overview});
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("sidebar").classList.toggle("open"));
+async function askAI(query,target,statusTarget,button){
+ const L=currentLabels();statusTarget.textContent=L.connecting;target.hidden=false;target.textContent=L.thinking;
+ if(button){button.disabled=true;button.textContent=L.thinking;}
+ try{
+  const response=await fetch("https://qaoo-business-ai.onrender.com/api/ai/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query,user:aiUser,conversation_id:conversationId})});
+  const data=await response.json().catch(()=>({}));
+  if(!response.ok){
+   const detail=data.provider_message?(" — "+data.provider_message):"";
+   const code=data.provider_code?(" ["+data.provider_code+"]"):"";
+   throw new Error((data.error||L.error)+code+detail);
+  }
+  if(data.conversation_id){conversationId=data.conversation_id;sessionStorage.setItem("qaoo_ai_conversation",conversationId);}
+  target.textContent=data.answer||"QAOO AI returned an empty response.";
+  statusTarget.textContent="Generated by QAOO AI · Dify";
+ }catch(err){
+  target.textContent=err.message==="Failed to fetch"?"The AI service is waking up or unreachable. Please try again in a moment.":err.message;
+  statusTarget.textContent=L.error;
+ }finally{if(button){button.disabled=false;button.textContent=L.create;}}
+}
+aiForm.addEventListener("submit",async e=>{e.preventDefault();const query=aiPrompt.value.trim();if(!query)return;await askAI(query,aiAnswer,aiStatus,aiSend)});
+document.getElementById("draftForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ const business=document.getElementById("business").value.trim(),audience=document.getElementById("audience").value.trim(),details=document.getElementById("details").value.trim();
+ const L=currentLabels();if(!business||!audience){document.getElementById("builderDesc").textContent=L.empty;return;}
+ const prompts={
+  marketing:"Act as a senior small-business marketing strategist. Create a practical marketing campaign brief with positioning, value proposition, offer, channels, sample messaging, call to action, a 7-day launch plan, and measurable KPIs.",
+  social:"Act as a social media strategist. Create 3 platform-ready social posts with hooks, captions, calls to action, relevant hashtags, and suggested visual concepts. Avoid unsupported claims.",
+  product:"Act as an expert ecommerce copywriter. Write a persuasive but truthful product title, short description, detailed description, key benefits, feature bullets, FAQ, and call to action. Do not invent product specifications.",
+  strategy:"Act as a practical business advisor for a small business. Create a realistic 30-day action plan with priorities, weekly milestones, customer acquisition ideas, simple KPIs, risks, and low-cost next steps. Avoid guarantees."
+ };
+ const lang=language.value==="ar"?"Arabic":language.value==="am"?"Amharic":"English";
+ const query=prompts[currentView]+"\n\nRespond in "+lang+".\nBusiness/product: "+business+"\nTarget customer: "+audience+"\nGoal and details: "+(details||"Please ask for missing critical facts or clearly state assumptions.")+"\n\nMake the output specific, actionable, and easy to use.";
+ const draftText=document.getElementById("draftText"),copyBtn=document.getElementById("copyBtn");
+ copyBtn.textContent=L.copy;output.hidden=false;
+ await askAI(query,draftText,document.getElementById("builderDesc"),e.submitter);
+});
+document.getElementById("copyBtn").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(document.getElementById("draftText").textContent);document.getElementById("copyBtn").textContent=currentLabels().copied;}catch{document.getElementById("copyBtn").textContent="Select and copy";}});
+language.addEventListener("change",e=>{
+ const lang=e.target.value,L=currentLabels();document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.getElementById("welcome").textContent=L.welcome;
+ document.querySelectorAll(".nav-link").forEach(x=>{const key=x.dataset.view;if(L[key])x.lastChild.textContent=" "+L[key]});
+ document.getElementById("aiStatus").textContent=L.ready;document.getElementById("aiSend").textContent=L.create;
+ document.getElementById("copyBtn").textContent=L.copy;
+});
