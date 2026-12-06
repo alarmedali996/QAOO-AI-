@@ -2,7 +2,7 @@
  * Before accepting enquiries, set CONTACT_EMAIL to an inbox you control
  * or connect a form provider. The form does not send data to a server.
  */
-const CONTACT_EMAIL = "replace-with-your-email@example.com";
+const CONTACT_EMAIL = "alarmedali996@gmail.com";
 
 const translations = {
   en: {
