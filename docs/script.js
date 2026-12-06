@@ -93,7 +93,8 @@
   $("sort").addEventListener("change",()=>{state.sort=$("sort").value;update(false);});
   $("cat-grid").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(b){state.category=b.dataset.cat;update(true);}});
   $("prices").addEventListener("click",e=>{const b=e.target.closest("[data-price]");if(b){state.price=b.dataset.price;update(false);}});
-  $("popular-grid").addEventListener("click",()=>{});
+  const quick = document.querySelector(".quick");
+  if (quick) quick.addEventListener("click",e=>{const b=e.target.closest("[data-q]");if(!b)return;state.query=b.dataset.q;state.category="all";$("hero-q").value=state.query;update(true);});
   $("tool-grid").addEventListener("click",e=>{const b=e.target.closest("[data-save]");if(!b)return;e.preventDefault();e.stopPropagation();const url=b.dataset.save;if(saved.has(url))saved.delete(url);else saved.add(url);try{localStorage.setItem(savedKey,JSON.stringify([...saved]));}catch(_){}render();});
   $("saved-toggle").addEventListener("click",()=>{state.savedOnly=!state.savedOnly;update(true);});
   $("show-more").addEventListener("click",()=>{state.shown+=PAGE_SIZE;render();});
