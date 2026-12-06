@@ -10,7 +10,7 @@ This is a lightweight, static marketing website for QAOO's website design and la
 
 ## Before publishing
 1. Review the package prices and included work. The displayed prices are indicative starting prices, not a binding quote.
-2. In `script.js`, replace `CONTACT_EMAIL` with an email inbox you control. The form currently opens the visitor's email app using `mailto:`; it does not send or store submissions on a server.
+2. The contact email is configured as `alarmedali996@gmail.com` in the page and in `script.js`. The form opens the visitor's email app using `mailto:`; it does not send or store submissions on a server. Visitors need an email app configured to send the enquiry.
 3. If you prefer a hosted form provider, connect it and update the form handler before accepting enquiries.
 4. Replace or approve every piece of copy, especially the service scope, turnaround expectations, and pricing.
 5. Keep the portfolio concepts labelled as samples until you have permission to show real client work.
