@@ -1,188 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>QAOO – Find the right AI tool for anything</title>
-  <meta name="description" content="Discover useful AI tools for writing, images, video, coding, marketing and more. Find the right tool for your work.">
-  <meta name="author" content="alarmedali996">
-  <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0a0e1a" media="(prefers-color-scheme: dark)">
-  <link rel="me" href="https://github.com/alarmedali996">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%234f46e5%22/><text x=%2250%22 y=%2270%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2265%22 font-weight=%22bold%22 fill=%22white%22>Q</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script>
-    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
-  </script>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <a class="skip" href="#directory">Skip to tools</a>
-
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="QAOO home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 6.8 16.1L21 22l-1.6-5.2A9.5 9.5 0 0 0 12 2.5Zm0 3a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Z"/><path d="m14.8 14.8 5.5 5.5"/></svg>
-        </span>
-        QAOO
-      </a>
-      <nav class="nav-links" aria-label="Main">
-        <a href="#popular">Popular</a>
-        <a href="#categories">Categories</a>
-        <a href="#directory">All tools</a>
-      </nav>
-      <div class="nav-actions">
-        <a class="icon-btn" href="https://github.com/alarmedali996" target="_blank" rel="noopener me" aria-label="View on GitHub" title="View on GitHub">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-        </a>
-        <button class="icon-btn saved-btn" id="saved-toggle" aria-pressed="false" title="Show saved tools">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.5 8 3.6 4.5 7.1 4.5c2 0 3.4 1.1 4.9 2.9 1.5-1.8 2.9-2.9 4.9-2.9 3.5 0 5.6 3.5 4.4 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>
-          <span class="saved-label">Saved</span>
-          <span class="count" id="saved-count">0</span>
-        </button>
-        <button class="icon-btn" id="theme-toggle" aria-label="Switch light or dark theme">
-          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M1.5 12h3M19.5 12h3M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
-          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="wrap hero-inner">
-        <p class="pill"><span class="dot"></span><span id="hero-total">880+</span> tools, updated for 2026</p>
-        <h1>Discover the right AI tool for anything.</h1>
-        <p class="hero-sub">Explore a curated collection of AI tools for writing, images, video, coding, marketing and more.</p>
-
-        <form class="hero-search" id="hero-form" role="search">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <label class="sr-only" for="hero-q">Search AI tools</label>
-          <input id="hero-q" type="search" placeholder="Search tools, like “logo” or “video”" autocomplete="off">
-          <button type="submit" class="btn btn-primary">Search</button>
-        </form>
-
-        <div class="quick" aria-label="Popular searches">
-          <span>Popular:</span>
-          <button type="button" data-q="video">Video</button>
-          <button type="button" data-q="logo">Logo</button>
-          <button type="button" data-q="email">Email</button>
-          <button type="button" data-q="voice">Voice</button>
-          <button type="button" data-q="resume">Resume</button>
-          <button type="button" data-q="website">Website</button>
-        </div>
-
-        <dl class="stats">
-          <div><dt>Tools</dt><dd id="stat-tools">0</dd></div>
-          <div><dt>Categories</dt><dd id="stat-cats">0</dd></div>
-          <div><dt>Free to start</dt><dd id="stat-free">0</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="section" id="popular">
-      <div class="wrap">
-        <div class="section-head">
-          <div><h2>Popular picks</h2><p>The tools most people start with.</p></div>
-        </div>
-        <div class="popular-grid" id="popular-grid"></div>
-      </div>
-    </section>
-
-    <section class="section" id="categories">
-      <div class="wrap">
-        <div class="section-head">
-          <div><h2>Browse by category</h2><p>Pick what you’re working on.</p></div>
-        </div>
-        <div class="cat-grid" id="cat-grid"></div>
-      </div>
-    </section>
-
-    <section class="section directory" id="directory">
-      <div class="wrap">
-        <div class="section-head">
-          <div><h2 id="dir-title">All tools</h2><p id="dir-sub">Showing all tools</p></div>
-        </div>
-
-        <div class="toolbar" id="toolbar">
-          <label class="search">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-            <span class="sr-only">Search tools</span>
-            <input id="q" type="search" placeholder="Search tools" autocomplete="off">
-            <kbd>/</kbd>
-          </label>
-          <label class="select"><span class="sr-only">Category</span><select id="cat-select"></select></label>
-          <label class="select select-sort">
-            <span class="sr-only">Sort</span>
-            <select id="sort">
-              <option value="rec">Recommended</option>
-              <option value="az">Name A–Z</option>
-            </select>
-          </label>
-          <div class="segmented" id="prices" role="group" aria-label="Price"></div>
-        </div>
-
-        <div class="active-filters" id="active-filters"></div>
-        <div class="tool-grid" id="tool-grid"></div>
-
-        <div class="empty" id="empty" hidden>
-          <div class="empty-icon" aria-hidden="true">🔍</div>
-          <h3>No tools found</h3>
-          <p id="empty-text">Try a different word or clear your filters.</p>
-          <button class="btn btn-ghost" id="clear-all" type="button">Clear filters</button>
-        </div>
-
-        <div class="more">
-          <button class="btn btn-ghost" id="show-more" type="button" hidden>Show more tools</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="cta">
-          <div>
-            <h2>Can’t find what you need?</h2>
-            <p>Over 10,000 AI tools exist. These directories track the newest and most niche ones.</p>
-          </div>
-          <div class="cta-links">
-            <a class="btn btn-light" href="https://theresanaiforthat.com/" target="_blank" rel="noopener noreferrer">There’s An AI For That</a>
-            <a class="btn btn-outline-light" href="https://www.aixploria.com/en/" target="_blank" rel="noopener noreferrer">AIxploria</a>
-            <a class="btn btn-outline-light" href="https://www.futurepedia.io/" target="_blank" rel="noopener noreferrer">Futurepedia</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="wrap footer-inner">
-      <div>
-        <a class="brand" href="#top">
-          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 6.8 16.1L21 22l-1.6-5.2A9.5 9.5 0 0 0 12 2.5Zm0 3a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Z"/><path d="m14.8 14.8 5.5 5.5"/></svg></span>
-          QAOO
-        </a>
-        <p>QAOO helps you discover useful AI tools. Prices and features can change, so check each provider before signing up.</p>
-      </div>
-      <p class="footer-note">
-        Logos belong to their owners. Built with HTML, CSS and JavaScript. Original project by
-        <a class="gh-link" href="https://github.com/alarmedali996" target="_blank" rel="noopener me" aria-label="alarmedali996 on GitHub">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          @alarmedali996
-        </a>.
-      </p>
-    </div>
-  </footer>
-
-  <button class="to-top" id="to-top" aria-label="Back to top" hidden>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
-  </button>
-
-  <script src="tools.js"></script>
-  <script src="script.js"></script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7fafc"><meta name="description" content="Discover products, compare sourcing options and request business quotes with QAOO DealHunter."><title>QAOO DealHunter — Source smarter. Buy better.</title><link rel="icon" href="logo.svg" type="image/svg+xml"><style>
+:root{--navy:#102b50;--teal:#00a982;--ink:#20334b;--muted:#728399;--line:#e5edf3;--bg:#f7fafc}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,Arial,sans-serif}a{text-decoration:none;color:inherit}button,input{font:inherit}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}.top{background:#0d2442;color:#d8e6f4;padding:8px 0;font-size:12px}.top .wrap{display:flex;justify-content:space-between}.top b{color:#69dfbb}.nav{background:white;border-bottom:1px solid var(--line);padding:15px 0}.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{width:215px;display:block}.links{display:flex;gap:28px;color:#60738a;font-weight:650;font-size:14px}.btn{border:0;border-radius:11px;padding:12px 17px;font-weight:800;display:inline-flex;justify-content:center;align-items:center;gap:7px;cursor:pointer}.primary{background:var(--teal);color:white;box-shadow:0 8px 22px #00a98230}.outline{background:#fff;border:1px solid var(--line);color:var(--navy)}.hero{padding:75px 0 48px;background:radial-gradient(ellipse at 80% 0,#d8f7ec,transparent 36%),linear-gradient(#fff,#f7fafc)}.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center}.pill{display:inline-block;background:#e7faf3;color:#078b6e;border:1px solid #cef1e4;border-radius:30px;padding:7px 12px;font-size:11px;font-weight:850;letter-spacing:1px}.hero h1{font-size:clamp(42px,5vw,65px);line-height:1.04;letter-spacing:-2.5px;color:var(--navy);margin:20px 0}.hero h1 em{font-style:normal;color:var(--teal)}.hero p{color:#6d8096;font-size:17px;max-width:560px}.search{display:flex;gap:8px;padding:8px;background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 15px 45px #15375b12;margin-top:26px}.search input{border:0;outline:0;min-width:0;flex:1;padding:10px}.popular{color:#8795a5;font-size:12px;margin-top:12px}.popular a{color:#536b83;text-decoration:underline;margin-left:10px}.art{height:350px;border-radius:28px;padding:28px;color:white;position:relative;overflow:hidden;background:linear-gradient(140deg,#102d55,#174d87 65%,#078879);box-shadow:0 25px 65px #12385b28}.art:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff25;border-radius:50%;right:-90px;top:-110px;box-shadow:0 0 0 30px #ffffff09,0 0 0 65px #ffffff07}.art small{color:#9be6d1;letter-spacing:1.5px;font-weight:800}.deal{position:absolute;background:white;color:#19314e;border-radius:16px;padding:17px;width:220px;box-shadow:0 18px 40px #00152d55}.deal.one{left:25px;top:90px;transform:rotate(-4deg)}.deal.two{right:18px;bottom:22px;transform:rotate(4deg)}.deal i{font-style:normal;font-size:32px;display:block}.deal b{display:block;margin:8px 0 2px}.deal span{color:var(--teal);font-weight:850}.tag{position:absolute;right:25px;top:32px;background:#00b78a;padding:8px 12px;border-radius:9px;font-size:11px;font-weight:850}.stats{display:grid;grid-template-columns:repeat(3,1fr);background:white;border:1px solid var(--line);border-radius:17px;margin:0 auto 38px;box-shadow:0 10px 30px #173d6009}.stat{padding:20px 25px;display:flex;gap:13px;align-items:center}.stat+.stat{border-left:1px solid var(--line)}.ico{width:42px;height:42px;border-radius:12px;background:#eef8ff;display:grid;place-items:center;font-size:20px}.stat b{display:block;color:var(--navy)}.stat small{color:#8190a0}.section{padding:50px 0}.head{margin-bottom:23px}.kicker{color:var(--teal);font-size:11px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.section h2{font-size:32px;letter-spacing:-1px;color:var(--navy);margin:5px 0}.muted{color:var(--muted);margin:0}.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.cat{background:white;border:1px solid var(--line);border-radius:16px;padding:17px 8px;text-align:center;cursor:pointer}.cat:hover,.cat.active{background:#f0fcf7;border-color:#80d9bd}.cat i{font-style:normal;font-size:26px;display:block}.cat b{font-size:12px;color:var(--navy)}.cat small{display:block;color:#8a98a7;font-size:10px}.featured{background:#f0f5f8}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden}.visual{height:150px;display:grid;place-items:center;font-size:60px;background:linear-gradient(135deg,#eaf5ff,#e4f8f0);position:relative}.visual.v2{background:linear-gradient(135deg,#f4f0ff,#e8f4ff)}.visual.v3{background:linear-gradient(135deg,#fff3e8,#eaf8f3)}.sample{position:absolute;top:11px;left:11px;background:white;border:1px solid var(--line);border-radius:7px;padding:4px 7px;font-size:9px;font-weight:850;color:#6d7e90}.body{padding:16px}.meta{display:flex;justify-content:space-between;color:#8997a6;font-size:10px}.body h3{color:var(--navy);font-size:16px;margin:9px 0 4px}.body p{color:#78899b;font-size:12px;margin:0 0 13px}.price{color:var(--teal);font-weight:850}.price small{color:#8997a6;font-weight:500}.foot{border-top:1px solid #eef2f5;margin-top:13px;padding-top:12px;display:flex;justify-content:space-between;align-items:center}.badge{background:#eef9f4;color:#078c6e;border-radius:7px;padding:5px 7px;font-size:10px;font-weight:800}.foot .btn{padding:8px 10px;font-size:11px}.notice{font-size:11px;color:#8190a0;margin-top:14px}.empty{grid-column:1/-1;text-align:center;background:white;border:1px dashed #cbd8e3;padding:30px;border-radius:16px;color:#718196}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{background:white;border:1px solid var(--line);border-radius:17px;padding:23px}.num{background:#e7faf3;color:#078c6e;border-radius:10px;padding:7px 11px;display:inline-block;font-weight:900}.step h3{color:var(--navy);margin:13px 0 4px}.step p{color:#7c8b9b;font-size:13px;margin:0}.banner{background:#102b50;color:white;border-radius:23px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px}.banner h2{color:white;margin:5px 0}.banner p{color:#c2d1df;margin:0}.footer{background:#0d2442;color:#d6e2ef;margin-top:55px;padding:43px 0 20px}.footgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}.footer img{width:200px;background:white;border-radius:8px;padding:4px}.footer p,.footer a{color:#adbed0;font-size:13px}.footer a{display:block;margin:8px 0}.footer h4{color:white;margin:0 0 10px}.copy{border-top:1px solid #ffffff20;margin-top:30px;padding-top:16px;color:#8fa4bb;font-size:11px}.modal{display:none;position:fixed;inset:0;background:#061a30bb;z-index:5;place-items:center;padding:16px}.modal.open{display:grid}.dialog{background:white;border-radius:20px;padding:24px;width:min(490px,100%)}.dialogtop{display:flex;justify-content:space-between}.close{border:0;border-radius:8px;padding:7px 10px}.dialog h3{color:var(--navy);margin:10px 0}.field{display:grid;gap:5px;margin:12px 0}.field label{font-size:12px;font-weight:800}.field input{border:1px solid #dce6ee;border-radius:9px;padding:11px}.note{color:#8391a0;font-size:11px}
+@media(max-width:850px){.heroGrid{grid-template-columns:1fr}.cats{grid-template-columns:repeat(3,1fr)}.links{display:none}.products{grid-template-columns:repeat(2,1fr)}}@media(max-width:580px){.wrap{width:calc(100% - 28px)}.logo{width:165px}.nav .btn.outline{display:none}.hero{padding:45px 0 35px}.hero h1{font-size:43px}.hero p{font-size:15px}.search{flex-wrap:wrap}.search input{flex-basis:100%}.search button{width:100%}.art{height:300px}.deal{width:180px;padding:13px}.deal.one{left:12px;top:82px}.deal.two{right:9px;bottom:16px}.stats{grid-template-columns:1fr}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.cats{grid-template-columns:repeat(2,1fr)}.products,.steps,.footgrid{grid-template-columns:1fr}.section{padding:38px 0}.section h2{font-size:27px}.banner{padding:24px;align-items:flex-start;flex-direction:column}.copy{line-height:1.8}}
+</style></head><body>
+<div class="top"><div class="wrap"><span>Global sourcing, made simpler</span><span><b>DEMO PREVIEW</b> · Sample listings only</span></div></div>
+<header class="nav"><div class="wrap"><a href="#"><img class="logo" src="logo.svg" alt="QAOO DealHunter"></a><nav class="links"><a href="#explore">Explore deals</a><a href="#categories">Categories</a><a href="#how">How it works</a></nav><a class="btn primary" href="mailto:alarmedali996@gmail.com?subject=QAOO%20Supplier%20Enquiry">For suppliers ↗</a></div></header>
+<main><section class="hero"><div class="wrap heroGrid"><div><span class="pill">✦ SMARTER B2B SOURCING</span><h1>Find better deals.<br><em>Build better business.</em></h1><p>Discover products, compare sourcing options and send quote requests — all in one simple business sourcing workspace.</p><div class="search"><input id="search" type="search" placeholder="What are you looking to source?"><button class="btn primary" id="searchBtn">Search deals →</button></div><div class="popular">Popular: <a href="#explore" data-q="office">Office furniture</a><a href="#explore" data-q="solar">Solar equipment</a><a href="#explore" data-q="packaging">Packaging</a></div></div><div class="art"><small>THE SMARTER WAY TO SOURCE</small><span class="tag">✦ Global sourcing</span><div class="deal one"><i>🪑</i><small>OFFICE ESSENTIALS</small><b>Workspace furniture</b><span>Compare offers</span></div><div class="deal two"><i>📦</i><small>BUSINESS SUPPLIES</small><b>Packaging solutions</b><span>Request a quote</span></div></div></div></section>
+<div class="wrap"><div class="stats"><div class="stat"><span class="ico">🌍</span><div><b>Discover global options</b><small>Explore sourcing categories</small></div></div><div class="stat"><span class="ico">⚖️</span><div><b>Compare with confidence</b><small>Review offer details</small></div></div><div class="stat"><span class="ico">✉️</span><div><b>Connect with suppliers</b><small>Send a direct enquiry</small></div></div></div></div>
+<section class="section" id="categories"><div class="wrap"><div class="head"><div class="kicker">Explore by category</div><h2>What does your business need?</h2><p class="muted">Start with a category and discover sourcing ideas.</p></div><div class="cats" id="cats"><button class="cat active" data-cat="all"><i>✦</i><b>All categories</b><small>Explore everything</small></button><button class="cat" data-cat="office"><i>🪑</i><b>Office</b><small>Furniture & supplies</small></button><button class="cat" data-cat="electronics"><i>💻</i><b>Electronics</b><small>Business technology</small></button><button class="cat" data-cat="solar"><i>☀️</i><b>Solar & energy</b><small>Power solutions</small></button><button class="cat" data-cat="packaging"><i>📦</i><b>Packaging</b><small>Boxes & materials</small></button><button class="cat" data-cat="construction"><i>🏗️</i><b>Construction</b><small>Tools & materials</small></button></div></div></section>
+<section class="section featured" id="explore"><div class="wrap"><div class="head"><div class="kicker">Sourcing inspiration</div><h2>Explore featured offers</h2><p class="muted">Illustrative demo cards — not verified suppliers or live prices.</p></div><div class="products" id="products">
+<article class="card" data-cat="office" data-name="Ergonomic office chair"><div class="visual "><span class="sample">DEMO ITEM</span>🪑</div><div class="body"><div class="meta"><span>OFFICE</span><span>Sample specification</span></div><h3>Ergonomic office chair</h3><p>Adjustable seating concept for modern workspaces.</p><div class="price">Request pricing <small>· no live price</small></div><div class="foot"><span class="badge">Quote enquiry</span><button class="btn outline request" data-item="Ergonomic office chair">Request quote ↗</button></div></div></article><article class="card" data-cat="electronics" data-name="Business laptop bundle"><div class="visual v2"><span class="sample">DEMO ITEM</span>💻</div><div class="body"><div class="meta"><span>ELECTRONICS</span><span>Sample specification</span></div><h3>Business laptop bundle</h3><p>Example device sourcing brief for growing teams.</p><div class="price">Request pricing <small>· no live price</small></div><div class="foot"><span class="badge">Quote enquiry</span><button class="btn outline request" data-item="Business laptop bundle">Request quote ↗</button></div></div></article><article class="card" data-cat="solar" data-name="Commercial solar kit"><div class="visual v3"><span class="sample">DEMO ITEM</span>☀️</div><div class="body"><div class="meta"><span>SOLAR</span><span>Sample specification</span></div><h3>Commercial solar kit</h3><p>Example brief for panels and business energy systems.</p><div class="price">Request pricing <small>· no live price</small></div><div class="foot"><span class="badge">Quote enquiry</span><button class="btn outline request" data-item="Commercial solar kit">Request quote ↗</button></div></div></article><article class="card" data-cat="packaging" data-name="Custom shipping boxes"><div class="visual v2"><span class="sample">DEMO ITEM</span>📦</div><div class="body"><div class="meta"><span>PACKAGING</span><span>Sample specification</span></div><h3>Custom shipping boxes</h3><p>Packaging sourcing concept for online sellers.</p><div class="price">Request pricing <small>· no live price</small></div><div class="foot"><span class="badge">Quote enquiry</span><button class="btn outline request" data-item="Custom shipping boxes">Request quote ↗</button></div></div></article><article class="card" data-cat="construction" data-name="Construction tool set"><div class="visual v3"><span class="sample">DEMO ITEM</span>🧰</div><div class="body"><div class="meta"><span>CONSTRUCTION</span><span>Sample specification</span></div><h3>Construction tool set</h3><p>Example equipment list for contractor procurement.</p><div class="price">Request pricing <small>· no live price</small></div><div class="foot"><span class="badge">Quote enquiry</span><button class="btn outline request" data-item="Construction tool set">Request quote ↗</button></div></div></article><article class="card" data-cat="packaging" data-name="Reusable retail bags"><div class="visual "><span class="sample">DEMO ITEM</span>🛍️</div><div class="body"><div class="meta"><span>PACKAGING</span><span>Sample specification</span></div><h3>Reusable retail bags</h3><p>Illustrative bulk packaging and branding requirement.</p><div class="price">Request pricing <small>· no live price</small></div><div class="foot"><span class="badge">Quote enquiry</span><button class="btn outline request" data-item="Reusable retail bags">Request quote ↗</button></div></div></article>
+</div><p class="notice">Demo notice: these are example products for preview only. QAOO DealHunter does not currently verify suppliers, stock, certifications or prices.</p></div></section>
+<section class="section" id="how"><div class="wrap"><div class="head"><div class="kicker">Simple by design</div><h2>From idea to supplier enquiry</h2><p class="muted">A clear workflow for business buyers.</p></div><div class="steps"><div class="step"><span class="num">01</span><h3>Describe what you need</h3><p>Search by product, category or sourcing requirement.</p></div><div class="step"><span class="num">02</span><h3>Compare your options</h3><p>Review supplier details and quotes when real listings are connected.</p></div><div class="step"><span class="num">03</span><h3>Request a quote</h3><p>Send your requirements to start a conversation with a supplier.</p></div></div></div></section>
+<section class="section"><div class="wrap"><div class="banner"><div><div class="kicker" style="color:#70dfbf">FOR SUPPLIERS & BRANDS</div><h2>Want your products discovered?</h2><p>Talk to QAOO about joining the supplier directory.</p></div><a class="btn primary" href="mailto:alarmedali996@gmail.com?subject=Become%20a%20QAOO%20supplier">Become a supplier ↗</a></div></div></section></main>
+<footer class="footer"><div class="wrap"><div class="footgrid"><div><img src="logo.svg" alt="QAOO DealHunter"><p>Find better deals. Build better business. A B2B sourcing marketplace concept designed to make product discovery simpler.</p></div><div><h4>Explore</h4><a href="#categories">Categories</a><a href="#explore">Featured offers</a><a href="#how">How it works</a></div><div><h4>Contact</h4><a href="mailto:alarmedali996@gmail.com">Supplier enquiries</a><a href="mailto:alarmedali996@gmail.com">General contact</a></div></div><div class="copy">© 2026 QAOO DealHunter. All rights reserved. · Demo preview — sample listings only.</div></div></footer>
+<div class="modal" id="modal"><div class="dialog"><div class="dialogtop"><span class="kicker">SUPPLIER ENQUIRY</span><button class="close" id="close">✕</button></div><h3>Request a quote</h3><p class="muted">This prepares an email in your mail app. Details are not saved on this demo site.</p><form id="form"><div class="field"><label>Product</label><input id="item" readonly></div><div class="field"><label>Your name / company</label><input id="company" required placeholder="Company or name"></div><div class="field"><label>Email address</label><input id="email" type="email" required placeholder="you@company.com"></div><div class="field"><label>Estimated quantity</label><input id="qty" placeholder="e.g. 100 units"></div><button class="btn primary" style="width:100%">Prepare email enquiry →</button></form></div></div>
+<script>
+const cards=[...document.querySelectorAll('.card')],q=document.getElementById('search'),modal=document.getElementById('modal');let category='all';
+function apply(){let n=0;cards.forEach(c=>{let ok=(category==='all'||c.dataset.cat===category)&&(!q.value.trim()||(c.dataset.name+' '+c.dataset.cat).toLowerCase().includes(q.value.trim().toLowerCase()));c.hidden=!ok;if(ok)n++});let e=document.getElementById('empty');if(!n&&!e){e=document.createElement('div');e.id='empty';e.className='empty';e.textContent='No matching demo items. Try another search or category.';document.getElementById('products').append(e)}else if(n&&e)e.remove()}
+document.getElementById('searchBtn').onclick=()=>{category='all';document.querySelectorAll('.cat').forEach(b=>b.classList.toggle('active',b.dataset.cat==='all'));apply();document.getElementById('explore').scrollIntoView({behavior:'smooth'})};q.addEventListener('input',apply);
+document.querySelectorAll('.cat').forEach(b=>b.onclick=()=>{category=b.dataset.cat;document.querySelectorAll('.cat').forEach(x=>x.classList.toggle('active',x===b));apply()});
+document.querySelectorAll('[data-q]').forEach(a=>a.onclick=()=>{q.value=a.dataset.q;category='all';apply()});
+document.querySelectorAll('.request').forEach(b=>b.onclick=()=>{document.getElementById('item').value=b.dataset.item;modal.classList.add('open')});
+document.getElementById('close').onclick=()=>modal.classList.remove('open');modal.onclick=e=>{if(e.target===modal)modal.classList.remove('open')};document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('open')});
+document.getElementById('form').onsubmit=e=>{e.preventDefault();let val=id=>document.getElementById(id).value;let subject=encodeURIComponent('QAOO DealHunter quote enquiry: '+val('item'));let body=encodeURIComponent('Product: '+val('item')+'\nCompany/name: '+val('company')+'\nEmail: '+val('email')+'\nEstimated quantity: '+val('qty'));location.href='mailto:alarmedali996@gmail.com?subject='+subject+'&body='+body};
+</script></body></html>
